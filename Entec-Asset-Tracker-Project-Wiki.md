@@ -9,7 +9,9 @@ https://docs.google.com/a/mymdc.net/document/d/16vvCfGQcwcIeCMspw5tUldQQ2A9BK2H8
 
 **Functional Specs:**
 
-Please see 4-Part guide @ Joel on Software Blog (Due 4/2/2015): 
+Please see 4-Part guide on "Painless Functional Specs" @ Joel on Software Blog (Due 4/2/2015): 
+
+http://www.joelonsoftware.com/articles/fog0000000036.html
 
 **UML & db ER Diagrams**
 
