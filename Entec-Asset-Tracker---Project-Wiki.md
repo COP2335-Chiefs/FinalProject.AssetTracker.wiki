@@ -1,0 +1,16 @@
+#Welcome to the FinalProject.AssetTracker wiki!
+
+
+This wiki will include links to our Scope of Work/Requirements Document, Functional Specifications, UML Design/Use-Case Diagrams, and any Database Entity-Relationship Diagrams that we will have saved on Google docs.
+
+**Scope of Work:**
+
+https://docs.google.com/a/mymdc.net/document/d/16vvCfGQcwcIeCMspw5tUldQQ2A9BK2H8eP9rBrrp7qo/edit?usp=sharing
+
+**Functional Specs:**
+
+Please see 4-Part guide @ Joel on Software Blog (Due 4/2/2015): 
+
+**UML & db ER Diagrams**
+
+Due: 4/9/2015
