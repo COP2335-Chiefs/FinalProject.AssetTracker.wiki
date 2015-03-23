@@ -1,4 +1,4 @@
-##Welcome to the MDC Entec AssetTracker Project!
+###Welcome to the MDC Entec AssetTracker Project!
 
 
 This wiki will include links to our Scope of Work/Requirements Document, Functional Specifications, UML Design/Use-Case Diagrams, and any Database Entity-Relationship Diagrams that we will have saved on Google docs.
